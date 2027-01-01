@@ -1,6 +1,6 @@
 # Awesome-Managed-Search-Observability-Cloud
 
-# Top Managed Search & Observability Cloud Ecosystem
+## Top Managed Search & Observability Cloud Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Managed Elasticsearch, Unified Telemetry & Self-Hosted Observability Backends*  
