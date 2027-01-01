@@ -48,34 +48,34 @@ The global observability and managed log-analytics market is valued at approxima
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Grafana OSS](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana OSS](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   **Fully free and self-hostable visualization layer**—the open-source foundation beneath Grafana Cloud with 150+ data source plugins (Prometheus/Mimir, Loki, Tempo, SQL, APIs). **Best for**: teams wanting complete control over where telemetry lives—accepting that you assemble and operate the stack.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   **CNCF-graduated metrics collection and alerting engine**—the industry standard for Kubernetes and cloud-native time-series monitoring, pairing seamlessly with Grafana. **Best for**: Kubernetes and cloud-native metrics—accepting that logs and traces require additional components.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **High-performance columnar SQL database**—increasingly the storage engine of choice behind modern observability platforms (SigNoz, HyperDX, Langfuse) for fast log and trace analytics. **Best for**: teams building custom high-throughput telemetry pipelines.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   **Horizontally scalable, multi-tenant log aggregation system**—inspired by Prometheus, indexing only metadata labels rather than full-text log bodies for cost efficiency. **Best for**: teams standardized on Prometheus/Grafana wanting low-cost log storage.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   **OpenTelemetry-native APM**—traces, metrics, logs, and exceptions in **one ClickHouse-backed store** with PromQL and ClickHouse SQL querying. **Best for**: teams wanting a unified OTel-native APM on a single backend—accepting ClickHouse operational ownership or managed cloud pricing.
 
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   **CNCF-graduated distributed tracing platform**—widely adopted for root-cause analysis, service dependency mapping, and OpenTelemetry trace ingestion. **Best for**: microservices teams needing battle-tested distributed tracing.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Cloud-native observability platform built in Rust**—unifies logs, metrics, traces, and RUM with object-storage-first architecture and ~10× lower storage costs than Elasticsearch. **Best for**: teams wanting a lightweight, single-binary Rust alternative to Elastic.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **Metrics-first MELT platform**—stateless Go-based components (`vminsert`, `vmselect`) uniquely suited to **Kubernetes HPA** with ~700 MB total stack footprint. **Best for**: Kubernetes-native teams wanting a metrics-first stack—accepting pre-GA logs/traces.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven, Apache 2.0 search and analytics suite**—forked from Elasticsearch 7.10.2 under the Linux Foundation with free security, alerting, anomaly detection, and SQL/PPL support. **Best for**: teams requiring permissive open-source licensing with Elasticsearch-compatible query DSL.
 
-- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub_Stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
   **Developer-friendly observability on ClickHouse and OpenTelemetry**—unifies session replays, logs, metrics, and traces in an intuitive UI. **Best for**: teams wanting a ClickHouse-backed observability platform with built-in session replay.
 
 **Frameworks for building custom systems**: For **managed Elasticsearch with published tier pricing**, **Elastic Cloud** starts at **$99/month** with AutoOps monitoring and Security/Observability features—accepting that advanced security and ML require Platinum or Enterprise . For **unified OTel-native APM on a single backend**, **SigNoz** provides traces, metrics, logs, and exceptions in one ClickHouse store . For **metrics-first MELT with Kubernetes HPA compatibility**, **VictoriaMetrics** delivers stateless components and Go-based resource efficiency . For **strict Apache 2.0 search and analytics**, **OpenSearch** provides Elasticsearch-compatible query DSL with free security and alerting . **No open-source project matches Splunk's mature SIEM content ecosystem** or **Datadog's broad product range and AI roadmap**—those are commercial platform capabilities .
@@ -115,4 +115,13 @@ Thank you for exploring this curated list! If you find this repository helpful, 
 
 <a href="https://github.com/sponsors/ishandutta2007">
   <img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor ishandutta2007" />
+</a>
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Managed-Search-Observability-Cloud&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Managed-Search-Observability-Cloud_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Managed-Search-Observability-Cloud_growth.svg">
+  </picture>
 </a>
